@@ -5,6 +5,7 @@ DeepSeek, OpenRouter, OpenAI, Anthropic ve yerel Ollama modelleri tek hafif
 pencerede.
 
 [Son sürümü indir](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
+[Web sitesi](https://xenxenom.github.io/dexenchat-releases/) ·
 [English](README.md) · [中文](README.zh.md)
 
 ![DexenChat ekran görüntüsü](docs/assets/screenshot.png)
@@ -63,3 +64,11 @@ Brave Search'e) gider. Analitik veya telemetri yok.
 - [English](README.md)
 - [Türkçe](README.tr.md)
 - [中文](README.zh.md)
+- Sitede diğer diller: [हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
+  [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
+  [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
+  [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
+  [বাংলা](https://xenxenom.github.io/dexenchat-releases/bn.html) ·
+  [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
+  [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
+  [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)

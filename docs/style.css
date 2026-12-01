@@ -85,8 +85,10 @@ header.site {
 nav.lang {
   margin-left: auto;
   display: flex;
-  gap: 14px;
-  font-size: 13px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px 12px;
+  font-size: 12px;
   color: var(--muted);
 }
 
@@ -336,11 +338,21 @@ footer.site a {
   color: var(--muted);
 }
 
+[dir="rtl"] th,
+[dir="rtl"] td {
+  text-align: right;
+}
+
+[dir="rtl"] .dot {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
 @media (max-width: 640px) {
   .hero {
     padding-top: 40px;
   }
   nav.lang {
-    gap: 10px;
+    gap: 6px 10px;
   }
 }

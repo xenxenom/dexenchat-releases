@@ -4,6 +4,7 @@
 使用 DeepSeek、OpenRouter、OpenAI、Anthropic 和本地 Ollama 模型。
 
 [下载最新版本](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
+[网站](https://xenxenom.github.io/dexenchat-releases/zh.html) ·
 [English](README.md) · [Türkçe](README.tr.md)
 
 ![DexenChat 截图](docs/assets/screenshot.png)
@@ -61,3 +62,11 @@
 - [English](README.md)
 - [Türkçe](README.tr.md)
 - [中文](README.zh.md)
+- 网站上的更多语言：[हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
+  [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
+  [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
+  [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
+  [বাংলা](https://xenxenom.github.io/dexenchat-releases/bn.html) ·
+  [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
+  [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
+  [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)
