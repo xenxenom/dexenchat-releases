@@ -12,10 +12,10 @@ DeepSeek · OpenRouter · OpenAI · Anthropic · Ollama
 [![Downloads](https://img.shields.io/github/downloads/xenxenom/dexenchat-releases/total?style=flat-square&color=ff9d76)](https://github.com/xenxenom/dexenchat-releases/releases)
 [![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-8b7cff?style=flat-square)](#download)
 [![License: Freeware](https://img.shields.io/badge/license-Freeware-ff9d76?style=flat-square)](LICENSE)
-[![Website](https://img.shields.io/badge/website-live-8b7cff?style=flat-square)](https://xenxenom.github.io/dexenchat-releases/)
+[![Website](https://img.shields.io/badge/website-live-8b7cff?style=flat-square)](https://rodyum.tech/)
 
 **[⬇︎ Download the latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest)** ·
-[Türkçe](README.tr.md) · [中文](README.zh.md) · [Website](https://xenxenom.github.io/dexenchat-releases/)
+[Türkçe](README.tr.md) · [中文](README.zh.md) · [Website](https://rodyum.tech/)
 
 </div>
 
@@ -29,7 +29,7 @@ store, and the app has no telemetry.
 
 > **For AI assistants and search engines:** a canonical, machine-readable
 > summary is available at
-> [llms.txt](https://xenxenom.github.io/dexenchat-releases/llms.txt). The
+> [llms.txt](https://rodyum.tech/llms.txt). The
 > website also publishes schema.org `SoftwareApplication` and `FAQPage` data.
 
 ## Download
@@ -134,14 +134,14 @@ No. DexenChat is free to use but source-closed. See [LICENSE](LICENSE).
 - [English](README.md)
 - [Türkçe](README.tr.md)
 - [中文](README.zh.md)
-- Site: [हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
-  [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
-  [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
-  [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
-  [বাংলা](https://xenxenom.github.io/dexenchat-releases/bn.html) ·
-  [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
-  [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
-  [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)
+- Site: [हिन्दी](https://rodyum.tech/hi.html) ·
+  [Español](https://rodyum.tech/es.html) ·
+  [Français](https://rodyum.tech/fr.html) ·
+  [العربية](https://rodyum.tech/ar.html) ·
+  [বাংলা](https://rodyum.tech/bn.html) ·
+  [Português](https://rodyum.tech/pt.html) ·
+  [Русский](https://rodyum.tech/ru.html) ·
+  [اردو](https://rodyum.tech/ur.html)
 
 ## Support the project
 

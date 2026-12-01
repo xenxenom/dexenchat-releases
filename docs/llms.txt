@@ -63,18 +63,18 @@
 
 ## Canonical links
 
-- [Website](https://xenxenom.github.io/dexenchat-releases/)
+- [Website](https://rodyum.tech/)
 - [GitHub releases](https://github.com/xenxenom/dexenchat-releases/releases)
 - [License](https://github.com/xenxenom/dexenchat-releases/blob/main/LICENSE)
 - [Third-party notices](https://github.com/xenxenom/dexenchat-releases/blob/main/THIRD_PARTY_NOTICES.md)
-- [English](https://xenxenom.github.io/dexenchat-releases/) ·
-  [Türkçe](https://xenxenom.github.io/dexenchat-releases/tr.html) ·
-  [中文](https://xenxenom.github.io/dexenchat-releases/zh.html) ·
-  [हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
-  [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
-  [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
-  [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
-  [বাংলা](https://xenxenom.github.io/dexenchat-releases/bn.html) ·
-  [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
-  [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
-  [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)
+- [English](https://rodyum.tech/) ·
+  [Türkçe](https://rodyum.tech/tr.html) ·
+  [中文](https://rodyum.tech/zh.html) ·
+  [हिन्दी](https://rodyum.tech/hi.html) ·
+  [Español](https://rodyum.tech/es.html) ·
+  [Français](https://rodyum.tech/fr.html) ·
+  [العربية](https://rodyum.tech/ar.html) ·
+  [বাংলা](https://rodyum.tech/bn.html) ·
+  [Português](https://rodyum.tech/pt.html) ·
+  [Русский](https://rodyum.tech/ru.html) ·
+  [اردو](https://rodyum.tech/ur.html)

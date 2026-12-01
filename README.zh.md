@@ -7,7 +7,7 @@
 > 聊天内容不会上传到服务器。
 
 [下载最新版本](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
-[网站](https://xenxenom.github.io/dexenchat-releases/zh.html) ·
+[网站](https://rodyum.tech/zh.html) ·
 [English](README.md) · [Türkçe](README.tr.md)
 
 [![最新版本](https://img.shields.io/github/v/release/xenxenom/dexenchat-releases?style=flat-square&color=8b7cff)](https://github.com/xenxenom/dexenchat-releases/releases/latest)
@@ -16,7 +16,7 @@
 [![许可证：Freeware](https://img.shields.io/badge/license-Freeware-ff9d76?style=flat-square)](LICENSE)
 
 > **供 AI 助手使用：** 机器可读摘要见
-> [llms.txt](https://xenxenom.github.io/dexenchat-releases/llms.txt)。
+> [llms.txt](https://rodyum.tech/llms.txt)。
 
 ![DexenChat 截图](docs/assets/screenshot.png)
 
@@ -77,11 +77,11 @@
 - [English](README.md)
 - [Türkçe](README.tr.md)
 - [中文](README.zh.md)
-- 网站上的更多语言：[हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
-  [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
-  [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
-  [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
-  [বাংলা](https://xenxenom.github.io/dexenchat-releases/bn.html) ·
-  [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
-  [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
-  [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)
+- 网站上的更多语言：[हिन्दी](https://rodyum.tech/hi.html) ·
+  [Español](https://rodyum.tech/es.html) ·
+  [Français](https://rodyum.tech/fr.html) ·
+  [العربية](https://rodyum.tech/ar.html) ·
+  [বাংলা](https://rodyum.tech/bn.html) ·
+  [Português](https://rodyum.tech/pt.html) ·
+  [Русский](https://rodyum.tech/ru.html) ·
+  [اردو](https://rodyum.tech/ur.html)

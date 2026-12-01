@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /api
 
 # AI assistants and search crawlers are welcome to index this page.
 User-agent: GPTBot
@@ -35,4 +37,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://xenxenom.github.io/dexenchat-releases/sitemap.xml
+Sitemap: https://rodyum.tech/sitemap.xml
