@@ -1,0 +1,17 @@
+DexenChat — Free Use License (source closed)
+Copyright (c) 2026 xenxenom (GitHub). All rights reserved.
+
+Permission is granted to download, install, and use DexenChat free of charge,
+for personal or commercial purposes.
+
+You must not:
+  * redistribute, sublicense, sell, rent, or lend copies of the app;
+  * publish, share, or otherwise make the source code available;
+  * reverse engineer, decompile, or disassemble the app, except to the extent
+    permitted by applicable law.
+
+The app is provided "as is", without warranty of any kind, express or implied.
+The author is not liable for any claim, damage, or loss arising from its use.
+
+DexenChat bundles third-party open-source components. Their own licenses apply
+to those components; see THIRD_PARTY_NOTICES.md.
