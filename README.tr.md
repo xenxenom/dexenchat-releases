@@ -1,0 +1,65 @@
+# DexenChat
+
+**macOS, Windows ve Linux için ücretsiz masaüstü AI sohbet uygulaması.**
+DeepSeek, OpenRouter, OpenAI, Anthropic ve yerel Ollama modelleri tek hafif
+pencerede.
+
+[Son sürümü indir](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
+[English](README.md) · [中文](README.zh.md)
+
+![DexenChat ekran görüntüsü](docs/assets/screenshot.png)
+
+## Özellikler
+
+- **Beş sağlayıcı** — DeepSeek (varsayılan), OpenRouter, OpenAI, Anthropic ve Ollama
+- **Yerel geçmiş** — sohbetler ve mesajlar cihazında kalır
+- **Model karşılaştırma** — aynı soruyu iki modele yan yana sor
+- **Kayıtlı sistem promptları** — başlıklı, yeniden kullanılabilir talimatlar
+- **Bağlam sıkıştırma** — uzun sohbetler kesilmez, eski turlar özetlenir
+- **Token sayacı** — yazarken bağlam bütçesini gör
+- **Dosya ve görseller** — metin dosyaları her modelde; görseller destekleyenlerde
+- **Web araması** — isteğe bağlı Brave Search sonuçları ve kaynak bağlantıları
+- **API anahtarları işletim sistemi kasasında** — macOS Keychain, Windows Credential Manager veya Linux Secret Service
+- **Telemetri yok** — uygulamanın kendi sunucusu yok
+
+## Desteklenen sağlayıcılar
+
+| Sağlayıcı | Örnekler | Not |
+| --- | --- | --- |
+| DeepSeek | `deepseek-chat`, `deepseek-reasoner` | Varsayılan; yalnızca metin |
+| OpenRouter | Claude, GPT, Gemini, Llama, Mistral, ücretsiz modeller | Tek anahtar, yüzlerce model |
+| OpenAI | GPT modelleri | Metin ve görsel |
+| Anthropic | Claude modelleri | Metin ve görsel |
+| Ollama | Yerel modeller | Görsel destekleyen modellerde metin ve görsel |
+
+## Kurulum
+
+1. [Son sürümü](https://github.com/xenxenom/dexenchat-releases/releases/latest) aç.
+2. Platformuna uygun paketi indir:
+   - macOS: `.dmg` (evrensel, Intel ve Apple Silicon)
+   - Windows: `.msi` veya `.exe` (x64)
+   - Linux: `.AppImage` veya `.deb` (x64)
+3. Kur ve aç.
+   - macOS imzasız: ilk açılışta sağ tık → **Aç**.
+   - Windows SmartScreen onay isteyebilir.
+   - Linux AppImage: gerekirse önce `chmod +x DexenChat*.AppImage`.
+4. **Ayarlar** bölümünden bir sağlayıcı anahtarı gir. DeepSeek anahtarı
+   [platform.deepseek.com](https://platform.deepseek.com), OpenRouter anahtarı
+   [openrouter.ai](https://openrouter.ai) üzerinden alınır.
+
+## Gizlilik
+
+Sohbetler ve ayarlar yerelde tutulur. API anahtarları işletim sisteminin gizli
+kasasında saklanır. İstekler yalnızca seçtiğin sağlayıcıya (web araması açıksa
+Brave Search'e) gider. Analitik veya telemetri yok.
+
+## Lisans
+
+Ücretsiz kullanım, kaynak kapalı. Ayrıntılar: [LICENSE](LICENSE) ve
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Kaynak kodu paylaşılmıyor.
+
+## Diller
+
+- [English](README.md)
+- [Türkçe](README.tr.md)
+- [中文](README.zh.md)

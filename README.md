@@ -1,50 +1,65 @@
 # DexenChat
 
-macOS için hafif, sade bir masaüstü LLM sohbet uygulaması. Anthropic, OpenAI,
-DeepSeek ve Ollama tek pencerede.
+**Free desktop AI chat app for macOS, Windows and Linux.** DeepSeek, OpenRouter,
+OpenAI, Anthropic and local Ollama models in one lightweight window.
 
-**[Son sürümü indir](https://github.com/xenxenom/dexenchat-releases/releases/latest)**
+[Download the latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
+[Türkçe](README.tr.md) · [中文](README.zh.md)
 
-## Özellikler
+![DexenChat screenshot](docs/assets/screenshot.png)
 
-- Dört model sağlayıcısı: Anthropic, OpenAI, DeepSeek, Ollama
-- Yerel sohbet geçmişi; uygulama kapanınca kaybolmaz
-- Aynı soruyu iki modele yan yana sorma (karşılaştırma)
-- Kayıtlı sistem promptları
-- Uzun sohbetlerde otomatik bağlam özetleme ve token sayacı
-- Dosya ve görsel ekleri (görseller destekleyen modellerde)
-- Brave Search anahtarıyla web araması, kaynak bağlantılarıyla
-- API anahtarları macOS Keychain'de; düz metin olarak diske yazılmaz
-- Yanıtlar akış halinde gelir, ortada durdurulabilir
+## Features
 
-## Kurulum
+- **Five providers** — DeepSeek (default), OpenRouter, OpenAI, Anthropic and Ollama
+- **Local history** — chats and messages stay on your device
+- **Model comparison** — ask one question to two models side by side
+- **Saved system prompts** — reusable instructions with a title
+- **Context compaction** — long chats are summarized instead of being cut off
+- **Token meter** — see the estimated context budget while you type
+- **Files and images** — text files everywhere; images on models that support them
+- **Web search** — optional Brave Search results with cited sources
+- **API keys in the OS keychain** — macOS Keychain, Windows Credential Manager or Linux Secret Service
+- **No telemetry** — the app has no backend of its own
 
-1. `DexenChat_0.1.0_aarch64.dmg` dosyasını indir ve aç.
-2. DexenChat'i Applications klasörüne sürükle.
-3. Uygulama imzalı değil. macOS "geliştirici doğrulanamadı" derse Finder'da
-   DexenChat'e sağ tık → **Aç** de; ya da Sistem Ayarları → Gizlilik ve Güvenlik
-   → **Yine de Aç**.
-4. Ayarlar'dan en az bir sağlayıcının API anahtarını gir. DeepSeek anahtarı
-   platform.deepseek.com, Brave Search anahtarı brave.com/search/api adresinden
-   alınır. Ollama için sunucu adresini gir.
+## Supported providers and models
 
-## Gerekenler
+| Provider | Examples | Notes |
+| --- | --- | --- |
+| DeepSeek | `deepseek-chat`, `deepseek-reasoner` | Default; text-only |
+| OpenRouter | Claude, GPT, Gemini, Llama, Mistral, free models | One key, hundreds of models |
+| OpenAI | GPT models | Text and images |
+| Anthropic | Claude models | Text and images |
+| Ollama | Local models | Text and images on vision models |
 
-- macOS 11 veya üzeri, Apple Silicon
-- En az bir sağlayıcı anahtarı ya da yerel Ollama
+## Install
 
-## Gizlilik
+1. Open the [latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest).
+2. Download the package for your platform:
+   - macOS: `.dmg` (universal, Intel and Apple Silicon)
+   - Windows: `.msi` or `.exe` (x64)
+   - Linux: `.AppImage` or `.deb` (x64)
+3. Install and open the app.
+   - macOS is unsigned: right-click → **Open** the first time.
+   - Windows SmartScreen may ask you to confirm.
+   - Linux AppImage: `chmod +x DexenChat*.AppImage` first if needed.
+4. Add a provider key in **Settings**. DeepSeek keys come from
+   [platform.deepseek.com](https://platform.deepseek.com); OpenRouter keys from
+   [openrouter.ai](https://openrouter.ai).
 
-Sohbetler ve ayarlar yalnızca bu cihazda tutulur. API anahtarları macOS
-Keychain'de saklanır. Uygulama kendi sunucusuna veri göndermez; istekler yalnızca
-seçtiğin sağlayıcıya ve web araması açıksa Brave Search'e gider. Telemetri yok.
+## Privacy
 
-## Lisans
+Chats and settings are stored locally. API keys live in the operating system's
+secret store. Requests go only to the provider you selected (and to Brave Search
+when web search is on). There is no analytics or telemetry.
 
-Ücretsiz kullanım, kaynak kapalı. Ayrıntılar için [LICENSE](LICENSE). Üçüncü
-taraf bileşenlerin lisansları [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-dosyasında. Kaynak kodu paylaşılmamaktadır.
+## License
 
-## Sürüm
+Free to use, source closed. See [LICENSE](LICENSE) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The source code is not
+published.
 
-0.1.0 — ilk sürüm.
+## Languages
+
+- [English](README.md)
+- [Türkçe](README.tr.md)
+- [中文](README.zh.md)
