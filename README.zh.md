@@ -3,6 +3,9 @@
 **适用于 macOS、Windows 和 Linux 的免费桌面 AI 聊天应用。** 在一个轻量窗口中
 使用 DeepSeek、OpenRouter、OpenAI、Anthropic 和本地 Ollama 模型。
 
+> **测试版。** DexenChat 需要账户：在应用内注册并验证邮箱即可开始。
+> 聊天内容不会上传到服务器。
+
 [下载最新版本](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
 [网站](https://xenxenom.github.io/dexenchat-releases/zh.html) ·
 [English](README.md) · [Türkçe](README.tr.md)
@@ -30,7 +33,7 @@
 - **文件和图片** — 所有模型支持文本文件；图片仅限支持的模型
 - **网页搜索** — 可选的 Brave Search 结果并附来源链接
 - **API 密钥保存在系统密钥库** — macOS Keychain、Windows Credential Manager 或 Linux Secret Service
-- **无遥测** — 应用没有自己的后端服务器
+- **无遥测** — 聊天内容不会上传；账户 API 只保存邮箱和测试/许可状态
 
 ## 支持的服务商
 
@@ -53,14 +56,16 @@
    - macOS 未签名：首次打开时右键 → **打开**。
    - Windows SmartScreen 可能要求确认。
    - Linux AppImage：必要时先运行 `chmod +x DexenChat*.AppImage`。
-4. 在**设置**中添加服务商密钥。DeepSeek 密钥来自
+4. 在应用内注册账户并验证邮箱验证码，即可开始。
+5. 在**设置**中添加服务商密钥。DeepSeek 密钥来自
    [platform.deepseek.com](https://platform.deepseek.com)，OpenRouter 密钥来自
    [openrouter.ai](https://openrouter.ai)。
 
 ## 隐私
 
-对话和设置保存在本地。API 密钥保存在操作系统的安全密钥库中。请求只会发送到
-你选择的服务商（开启网页搜索时还会发送到 Brave Search）。没有分析或遥测。
+对话、设置和文件保存在本地。API 密钥保存在操作系统的安全密钥库中。账户 API
+只保存邮箱、密码哈希和测试/许可状态；聊天内容不会上传。请求只会发送到你选择
+的服务商（开启网页搜索时还会发送到 Brave Search）。没有分析或遥测。
 
 ## 许可
 

@@ -64,6 +64,7 @@
         <a class="brand" href="./"><span class="tile">❯_</span> DexenChat</a>
         <nav class="lang" aria-label="Language"><a href="." hreflang="en" lang="en">EN</a> <a href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a> <a href="hi.html" hreflang="hi" lang="hi">हिन्दी</a> <a href="es.html" hreflang="es" lang="es">ES</a> <a href="fr.html" hreflang="fr" lang="fr">FR</a> <a href="ar.html" hreflang="ar" lang="ar">AR</a> <a href="bn.html" hreflang="bn" lang="bn">বাংলা</a> <a href="pt.html" hreflang="pt" lang="pt">PT</a> <a href="ru.html" hreflang="ru" lang="ru">RU</a> <a href="ur.html" hreflang="ur" lang="ur">اردو</a> <a href="tr.html" aria-current="page" hreflang="tr" lang="tr">TR</a></nav>
       </header>
+        <div class="beta-note">Beta — e-posta doğrulaması gerekir; sohbetler cihazında kalır.</div>
 
       <main>
         <section class="hero">
@@ -82,7 +83,7 @@
             <span>macOS evrensel</span>
             <span>Windows x64</span>
             <span>Linux x64</span>
-            <span>Hesap yok</span>
+            <span>Beta</span>
             <span>Telemetri yok</span>
           </div>
           <div class="shot">
@@ -131,6 +132,7 @@
           <div class="install">
             <div class="card"><h3>İndir</h3><p>GitHub'daki son sürümden platformuna uygun paketi al.</p></div>
             <div class="card"><h3>Kur</h3><p>macOS .dmg, Windows .msi/.exe, Linux .AppImage/.deb. Paketler imzasız; bir kez onayla.</p></div>
+            <div class="card"><h3>Hesap</h3><p>Hesap oluştur, e-posta kodunu doğrula ve başla.</p></div>
             <div class="card"><h3>Anahtar ekle</h3><p>Ayarlar'a DeepSeek veya OpenRouter anahtarı gir. Ollama anahtar istemez.</p></div>
             <div class="card"><h3>Sohbete başla</h3><p>Model seç, yaz; geçmiş cihazında kalsın.</p></div>
           </div>
@@ -139,14 +141,16 @@
         <section id="gizlilik">
           <h2>Varsayılan olarak gizli</h2>
           <p class="section-lede">
-            DexenChat'in kendi sunucusu yok. Sohbetler ve ayarlar yerelde kalır.
-            İstekler yalnızca seçtiğin sağlayıcıya, web araması açıksa Brave
-            Search'e gider. Analitik veya telemetri yok.
+            DexenChat'in kapalı beta için küçük bir hesap API'si var. Sohbetler,
+            ayarlar ve dosyalar yerelde kalır; API yalnızca e-posta, parola özeti
+            ve beta durumunu saklar. İstekler yalnızca seçtiğin sağlayıcıya, web
+            araması açıksa Brave Search'e gider. Analitik veya telemetri yok.
           </p>
         </section>
 
         <section id="sss">
           <h2>Sık sorulanlar</h2>
+          <details><summary>Hesap gerekiyor mu?</summary><p>Beta sırasında evet. Uygulamada kayıt ol ve e-posta kodunu doğrula; erişim otomatik açılır. Sohbet geçmişi yerelde kalır.</p></details>
           <details><summary>DexenChat ücretsiz mi?</summary><p>Evet. Uygulama ücretsiz indirilir ve kullanılır. Yalnızca seçtiğin AI sağlayıcısına, ücret alıyorsa API kullanımı için ödeme yaparsın.</p></details>
           <details><summary>Hangi sağlayıcılar destekleniyor?</summary><p>DeepSeek, OpenRouter, OpenAI, Anthropic ve Ollama. OpenRouter tek anahtarla yüzlerce modele erişim verir.</p></details>
           <details><summary>API anahtarlarım nerede saklanıyor?</summary><p>İşletim sisteminin gizli kasasında: macOS Keychain, Windows Credential Manager veya Linux Secret Service.</p></details>

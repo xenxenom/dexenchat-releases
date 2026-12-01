@@ -64,6 +64,7 @@
         <a class="brand" href="./"><span class="tile">❯_</span> DexenChat</a>
         <nav class="lang" aria-label="Language"><a href="." hreflang="en" lang="en">EN</a> <a href="zh.html" aria-current="page" hreflang="zh-CN" lang="zh-CN">中文</a> <a href="hi.html" hreflang="hi" lang="hi">हिन्दी</a> <a href="es.html" hreflang="es" lang="es">ES</a> <a href="fr.html" hreflang="fr" lang="fr">FR</a> <a href="ar.html" hreflang="ar" lang="ar">AR</a> <a href="bn.html" hreflang="bn" lang="bn">বাংলা</a> <a href="pt.html" hreflang="pt" lang="pt">PT</a> <a href="ru.html" hreflang="ru" lang="ru">RU</a> <a href="ur.html" hreflang="ur" lang="ur">اردو</a> <a href="tr.html" hreflang="tr" lang="tr">TR</a></nav>
       </header>
+        <div class="beta-note">测试版 — 需要邮箱验证；聊天记录保存在本地。</div>
 
       <main>
         <section class="hero">
@@ -81,7 +82,7 @@
             <span>macOS 通用版</span>
             <span>Windows x64</span>
             <span>Linux x64</span>
-            <span>无需账号</span>
+            <span>测试版</span>
             <span>无遥测</span>
           </div>
           <div class="shot">
@@ -130,6 +131,7 @@
           <div class="install">
             <div class="card"><h3>下载</h3><p>从最新 GitHub 版本下载适合你系统的安装包。</p></div>
             <div class="card"><h3>安装</h3><p>macOS .dmg、Windows .msi/.exe、Linux .AppImage/.deb。安装包未签名，确认一次即可。</p></div>
+            <div class="card"><h3>账户</h3><p>创建账户并验证邮箱验证码即可开始。</p></div>
             <div class="card"><h3>添加密钥</h3><p>在设置中填入 DeepSeek 或 OpenRouter 密钥。Ollama 不需要密钥。</p></div>
             <div class="card"><h3>开始聊天</h3><p>选择模型，输入问题，记录留在本机。</p></div>
           </div>
@@ -138,13 +140,15 @@
         <section id="privacy">
           <h2>默认保护隐私</h2>
           <p class="section-lede">
-            DexenChat 没有自己的后端。对话和设置保存在本地。请求只会发送到你
-            选择的服务商；开启网页搜索时还会发送到 Brave Search。没有分析或遥测。
+            DexenChat 为封闭测试提供了一个小型账户 API。对话、设置和文件保存在
+            本地；API 只保存邮箱、密码哈希和测试状态。请求只会发送到你选择的
+            服务商；开启网页搜索时还会发送到 Brave Search。没有分析或遥测。
           </p>
         </section>
 
         <section id="faq">
           <h2>常见问题</h2>
+          <details><summary>需要账户吗？</summary><p>测试版期间需要。请在应用内注册并验证邮箱验证码，访问会自动开通；聊天记录保存在本地。</p></details>
           <details><summary>DexenChat 免费吗？</summary><p>是的。应用免费下载和使用。只需向所选 AI 服务商支付其 API 费用（如果收费）。</p></details>
           <details><summary>支持哪些 AI 服务商？</summary><p>DeepSeek、OpenRouter、OpenAI、Anthropic 和 Ollama。OpenRouter 用一个密钥即可访问数百个模型。</p></details>
           <details><summary>API 密钥保存在哪里？</summary><p>操作系统密钥库：macOS Keychain、Windows Credential Manager 或 Linux Secret Service。</p></details>

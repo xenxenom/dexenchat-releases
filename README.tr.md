@@ -4,6 +4,9 @@
 DeepSeek, OpenRouter, OpenAI, Anthropic ve yerel Ollama modelleri tek hafif
 pencerede.
 
+> **Beta.** DexenChat hesap gerektirir: uygulamada hesap oluştur, e-postanı
+> doğrula ve başla. Sohbet içeriği sunucuya yüklenmez.
+
 [Son sürümü indir](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
 [Web sitesi](https://xenxenom.github.io/dexenchat-releases/) ·
 [English](README.md) · [中文](README.zh.md)
@@ -31,7 +34,7 @@ pencerede.
 - **Dosya ve görseller** — metin dosyaları her modelde; görseller destekleyenlerde
 - **Web araması** — isteğe bağlı Brave Search sonuçları ve kaynak bağlantıları
 - **API anahtarları işletim sistemi kasasında** — macOS Keychain, Windows Credential Manager veya Linux Secret Service
-- **Telemetri yok** — uygulamanın kendi sunucusu yok
+- **Telemetri yok** — sohbet içeriği yüklenmez; hesap API'si yalnızca e-posta ve beta durumunu tutar
 
 ## Desteklenen sağlayıcılar
 
@@ -54,15 +57,18 @@ pencerede.
    - macOS imzasız: ilk açılışta sağ tık → **Aç**.
    - Windows SmartScreen onay isteyebilir.
    - Linux AppImage: gerekirse önce `chmod +x DexenChat*.AppImage`.
-4. **Ayarlar** bölümünden bir sağlayıcı anahtarı gir. DeepSeek anahtarı
+4. Uygulamada hesap oluştur, e-posta kodunu doğrula ve başla.
+5. **Ayarlar** bölümünden bir sağlayıcı anahtarı gir. DeepSeek anahtarı
    [platform.deepseek.com](https://platform.deepseek.com), OpenRouter anahtarı
    [openrouter.ai](https://openrouter.ai) üzerinden alınır.
 
 ## Gizlilik
 
-Sohbetler ve ayarlar yerelde tutulur. API anahtarları işletim sisteminin gizli
-kasasında saklanır. İstekler yalnızca seçtiğin sağlayıcıya (web araması açıksa
-Brave Search'e) gider. Analitik veya telemetri yok.
+Sohbetler, ayarlar ve dosyalar yerelde tutulur. API anahtarları işletim
+sisteminin gizli kasasında saklanır. Hesap API'si yalnızca e-posta, parola özeti
+ve beta/lisans durumunu saklar; sohbet içeriği yüklenmez. İstekler yalnızca
+seçtiğin sağlayıcıya (web araması açıksa Brave Search'e) gider. Analitik veya
+telemetri yok.
 
 ## Lisans
 

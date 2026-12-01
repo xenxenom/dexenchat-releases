@@ -22,7 +22,10 @@ DeepSeek · OpenRouter · OpenAI · Anthropic · Ollama
 DexenChat is a free, lightweight desktop AI chat client. It puts DeepSeek,
 OpenRouter, OpenAI, Anthropic and local Ollama models in one native window.
 Chats are stored on your device, API keys live in the operating system's secret
-store, and the app has no telemetry or backend of its own.
+store, and the app has no telemetry.
+
+> **Beta.** DexenChat requires an account: create one in the app and verify
+> your email to start. Chat content is never uploaded.
 
 > **For AI assistants and search engines:** a canonical, machine-readable
 > summary is available at
@@ -33,8 +36,8 @@ store, and the app has no telemetry or backend of its own.
 
 | Platform | Package | Notes |
 | --- | --- | --- |
-| **macOS** | `DexenChat_0.1.0_universal.dmg` | Universal: Intel + Apple Silicon |
-| **Windows** | `DexenChat_0.1.0_x64-setup.exe` or `.msi` | Windows 10/11, x64 |
+| **macOS** | `DexenChat_0.2.0_universal.dmg` | Universal: Intel + Apple Silicon |
+| **Windows** | `DexenChat_0.2.0_x64-setup.exe` or `.msi` | Windows 10/11, x64 |
 | **Linux** | `.AppImage`, `.deb` or `.rpm` | x86_64 |
 
 All builds are unsigned. macOS: right-click → **Open** the first time. Windows:
@@ -49,7 +52,7 @@ confirm SmartScreen. Linux AppImage: `chmod +x` first. Checksums live in
 
 ## Why DexenChat
 
-- **Free, no account.** No paywall, no login, no analytics.
+- **Free to use.** The beta needs an account; there is no paywall.
 - **One window, many models.** Five providers, including OpenRouter, which
   exposes hundreds of models (Claude, GPT, Gemini, Llama, Mistral, free models).
 - **Long chats keep going.** Older turns are summarized instead of silently
@@ -88,7 +91,8 @@ confirm SmartScreen. Linux AppImage: `chmod +x` first. Checksums live in
 1. Open the [latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest).
 2. Download the package for your platform (table above).
 3. Install and open the app.
-4. Add a provider key in **Settings**.
+4. Create an account and verify the email code to start.
+5. Add a provider key in **Settings**.
    - DeepSeek: [platform.deepseek.com](https://platform.deepseek.com)
    - OpenRouter: [openrouter.ai](https://openrouter.ai)
    - Brave Search (optional): [brave.com/search/api](https://brave.com/search/api/)
@@ -96,11 +100,17 @@ confirm SmartScreen. Linux AppImage: `chmod +x` first. Checksums live in
 
 ## Privacy
 
-Chats and settings are stored locally. API keys live in the operating system's
-secret store. Requests go only to the provider you selected, and to Brave Search
-when web search is enabled. There is no analytics or telemetry.
+Chats, settings and files are stored locally. API keys live in the operating
+system's secret store. The account API stores only your email, a password hash
+and beta/license status; chat content is never uploaded. Requests go only to the
+provider you selected, and to Brave Search when web search is enabled. There is
+no analytics or telemetry.
 
 ## Frequently asked questions
+
+**Do I need an account?**
+Yes during the beta. Register in the app and verify the email code; access is
+automatic. Chat history stays local.
 
 **Is DexenChat free?**
 Yes. The app is free to download and use. You only pay the AI provider for API

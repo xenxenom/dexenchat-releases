@@ -3,19 +3,21 @@
 > DexenChat is a free desktop AI chat application for macOS, Windows and Linux.
 > It supports DeepSeek (default), OpenRouter, OpenAI, Anthropic and local Ollama
 > models in one lightweight native window. Chats stay on the device, API keys are
-> stored in the operating system keychain, and the app has no telemetry.
+> stored in the operating system keychain, and the app has no telemetry. The
+> beta requires an account; verifying your email grants access.
 
 ## Download
 
 - [Latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest)
-- [macOS universal DMG](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_universal.dmg) (Intel + Apple Silicon)
-- [Windows installer](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_x64-setup.exe) and [MSI](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_x64_en-US.msi)
-- [Linux AppImage](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_amd64.AppImage), [DEB](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_amd64.deb), [RPM](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat-0.1.0-1.x86_64.rpm)
-- [SHA256SUMS](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/SHA256SUMS)
+- [macOS universal DMG](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/DexenChat_0.2.0_universal.dmg) (Intel + Apple Silicon)
+- [Windows installer](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/DexenChat_0.2.0_x64-setup.exe) and [MSI](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/DexenChat_0.2.0_x64_en-US.msi)
+- [Linux AppImage](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/DexenChat_0.2.0_amd64.AppImage), [DEB](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/DexenChat_0.2.0_amd64.deb), [RPM](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/DexenChat-0.2.0-1.x86_64.rpm)
+- [SHA256SUMS](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.2.0/SHA256SUMS)
 
 ## What it is
 
-- **Free** desktop app, no account, no paywall, no telemetry.
+- **Free** desktop app with no paywall and no telemetry. The beta needs an
+  account; email verification grants access.
 - **Platforms:** macOS (universal), Windows 10/11 x64, Linux x86_64.
 - **Providers:** DeepSeek, OpenRouter, OpenAI, Anthropic, Ollama.
 - **Models:** any model exposed by those providers; OpenRouter gives one-key
@@ -23,8 +25,13 @@
 - **Features:** local chat history, side-by-side model comparison, saved system
   prompts, context compaction, token budget meter, file and image attachments,
   optional Brave Search web lookup with cited sources, streaming and stop.
-- **Privacy:** history is local; keys are in macOS Keychain, Windows Credential
-  Manager or Linux Secret Service; the app has no backend.
+- **Accounts:** email + password, email verification code, password reset;
+  access is granted automatically after verification. Passwords use Argon2id. Transactional mail is delivered through
+  Resend.
+- **Privacy:** chat content, settings and files stay local. The account API
+  stores only email, a password hash and beta/license status. API keys live in
+  macOS Keychain, Windows Credential Manager or Linux Secret Service. The app has
+  no analytics.
 - **License:** free to use, source closed. Download page and license are public.
 
 ## Who should use it
@@ -32,7 +39,7 @@
 - People looking for a free, lightweight desktop alternative to Chatbox,
   ChatWise, Jan or Open WebUI.
 - DeepSeek and OpenRouter users who want one client for many models.
-- Privacy-conscious users who do not want telemetry or a hosted account.
+- Privacy-conscious users who do not want telemetry or chat uploads.
 - Users who want cloud models and local Ollama models in the same window.
 
 ## Frequently asked questions
@@ -40,15 +47,19 @@
 - **What is DexenChat?** A free native desktop AI chat client for macOS,
   Windows and Linux.
 - **Is DexenChat free?** Yes. Only the AI provider may charge for API usage.
+- **Do I need an account?** Yes during the beta. Register in the app and
+  verify the email code; access is automatic.
 - **Which AI providers are supported?** DeepSeek, OpenRouter, OpenAI, Anthropic
   and Ollama.
 - **Does it support macOS, Windows and Linux?** Yes, all three.
 - **Is it open source?** No. It is freeware with source closed.
 - **Where are API keys stored?** In the operating system secret store.
+- **Is chat data uploaded?** No. Only account metadata (email, password hash,
+  beta status) is stored on the account server.
 - **Does it have telemetry?** No.
 - **Does it work offline?** With local Ollama models, yes.
 - **How do I install it?** Open the latest release, download the package for
-  your platform, install, then add a provider key in Settings.
+  your platform, install, create an account and add a provider key in Settings.
 
 ## Canonical links
 

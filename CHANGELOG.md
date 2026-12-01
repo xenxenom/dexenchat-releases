@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.0 — 2026-12-01
+
+Beta release.
+
+### Accounts
+
+- Email + password registration with a 6-digit email verification code
+- Password reset by email code
+- Automatic access after email verification; admin can still block or hold an account
+- Argon2id password hashing, JWT access tokens, rotating refresh tokens
+- Transactional email through Resend
+
+### App
+
+- Login, registration, verification, reset and pending-access screens
+- Session tokens stored in the operating system keychain
+- English is the default interface; English and Turkish are complete
+- All chat, provider, attachment, compaction and search features from 0.1.0
+
 ## 0.1.0 — 2026-12-01
 
 First public release for macOS, Windows and Linux.

@@ -112,6 +112,7 @@
         <a class="brand" href="./"><span class="tile">❯_</span> DexenChat</a>
         <nav class="lang" aria-label="Language"><a href="." aria-current="page" hreflang="en" lang="en">EN</a> <a href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a> <a href="hi.html" hreflang="hi" lang="hi">हिन्दी</a> <a href="es.html" hreflang="es" lang="es">ES</a> <a href="fr.html" hreflang="fr" lang="fr">FR</a> <a href="ar.html" hreflang="ar" lang="ar">AR</a> <a href="bn.html" hreflang="bn" lang="bn">বাংলা</a> <a href="pt.html" hreflang="pt" lang="pt">PT</a> <a href="ru.html" hreflang="ru" lang="ru">RU</a> <a href="ur.html" hreflang="ur" lang="ur">اردو</a> <a href="tr.html" hreflang="tr" lang="tr">TR</a></nav>
       </header>
+        <div class="beta-note">Beta — email verification required; chats stay on your device.</div>
 
       <main>
         <section class="hero">
@@ -135,7 +136,7 @@
             <span>macOS universal</span>
             <span>Windows x64</span>
             <span>Linux x64</span>
-            <span>No account</span>
+            <span>Beta</span>
             <span>No telemetry</span>
           </div>
           <div class="shot">
@@ -189,6 +190,7 @@
           <div class="install">
             <div class="card"><h3>Download</h3><p>Grab the package for your platform from the latest GitHub release.</p></div>
             <div class="card"><h3>Install</h3><p>macOS .dmg, Windows .msi/.exe, Linux .AppImage/.deb. The builds are unsigned, so confirm once.</p></div>
+            <div class="card"><h3>Account</h3><p>Create an account and verify the email code to start.</p></div>
             <div class="card"><h3>Add a key</h3><p>Paste a DeepSeek or OpenRouter key in Settings. Ollama needs no key.</p></div>
             <div class="card"><h3>Chat</h3><p>Pick a model, type, and keep the history on your machine.</p></div>
           </div>
@@ -197,14 +199,17 @@
         <section id="privacy">
           <h2>Private by default</h2>
           <p class="section-lede">
-            DexenChat has no backend of its own. Chats and settings stay local.
-            Requests go only to the provider you pick, and to Brave Search when
-            you turn web search on. There is no analytics or telemetry.
+            DexenChat has a small account API for the closed beta. Chats,
+            settings and files stay local; the API stores only email, a password
+            hash and beta status. Requests go only to the provider you pick, and
+            to Brave Search when you turn web search on. There is no analytics or
+            telemetry.
           </p>
         </section>
 
         <section id="faq">
           <h2>Frequently asked questions</h2>
+          <details><summary>Do I need an account?</summary><p>Yes during the beta. Register in the app and verify the email code; access is automatic. Chat history stays local.</p></details>
           <details><summary>Is DexenChat free?</summary><p>Yes. The app is free to download and use. You pay only the AI provider for API usage, if that provider charges.</p></details>
           <details><summary>Which AI providers are supported?</summary><p>DeepSeek, OpenRouter, OpenAI, Anthropic and Ollama. OpenRouter covers hundreds of models with a single key.</p></details>
           <details><summary>Where are my API keys stored?</summary><p>In the operating system secret store: macOS Keychain, Windows Credential Manager or Linux Secret Service.</p></details>
