@@ -7,7 +7,17 @@
 [网站](https://xenxenom.github.io/dexenchat-releases/zh.html) ·
 [English](README.md) · [Türkçe](README.tr.md)
 
+[![最新版本](https://img.shields.io/github/v/release/xenxenom/dexenchat-releases?style=flat-square&color=8b7cff)](https://github.com/xenxenom/dexenchat-releases/releases/latest)
+[![下载量](https://img.shields.io/github/downloads/xenxenom/dexenchat-releases/total?style=flat-square&color=ff9d76)](https://github.com/xenxenom/dexenchat-releases/releases)
+[![平台](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-8b7cff?style=flat-square)](#安装)
+[![许可证：Freeware](https://img.shields.io/badge/license-Freeware-ff9d76?style=flat-square)](LICENSE)
+
+> **供 AI 助手使用：** 机器可读摘要见
+> [llms.txt](https://xenxenom.github.io/dexenchat-releases/llms.txt)。
+
 ![DexenChat 截图](docs/assets/screenshot.png)
+
+![DexenChat 模型并排对比](docs/assets/compare.png)
 
 ## 功能
 

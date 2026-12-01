@@ -8,7 +8,17 @@ pencerede.
 [Web sitesi](https://xenxenom.github.io/dexenchat-releases/) ·
 [English](README.md) · [中文](README.zh.md)
 
+[![Son sürüm](https://img.shields.io/github/v/release/xenxenom/dexenchat-releases?style=flat-square&color=8b7cff)](https://github.com/xenxenom/dexenchat-releases/releases/latest)
+[![İndirmeler](https://img.shields.io/github/downloads/xenxenom/dexenchat-releases/total?style=flat-square&color=ff9d76)](https://github.com/xenxenom/dexenchat-releases/releases)
+[![Platformlar](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-8b7cff?style=flat-square)](#kurulum)
+[![Lisans: Freeware](https://img.shields.io/badge/license-Freeware-ff9d76?style=flat-square)](LICENSE)
+
+> **Yapay zekâ asistanları için:** makine okunur özet
+> [llms.txt](https://xenxenom.github.io/dexenchat-releases/llms.txt).
+
 ![DexenChat ekran görüntüsü](docs/assets/screenshot.png)
+
+![DexenChat yan yana model karşılaştırma](docs/assets/compare.png)
 
 ## Özellikler
 

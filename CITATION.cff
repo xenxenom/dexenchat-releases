@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use DexenChat in your work, please cite this software."
+title: "DexenChat"
+type: software
+version: 0.1.0
+date-released: 2026-12-01
+abstract: >-
+  DexenChat is a free desktop AI chat application for macOS, Windows and Linux.
+  It supports DeepSeek, OpenRouter, OpenAI, Anthropic and local Ollama models in
+  one native window, with local chat history, context compaction, file and image
+  attachments, and optional web search. API keys are stored in the operating
+  system keychain and the app has no telemetry.
+authors:
+  - name: "xenxenom"
+    website: "https://github.com/xenxenom"
+url: "https://xenxenom.github.io/dexenchat-releases/"
+repository-code: "https://github.com/xenxenom/dexenchat-releases"
+license-url: "https://github.com/xenxenom/dexenchat-releases/blob/main/LICENSE"
+keywords:
+  - AI chat
+  - desktop app
+  - DeepSeek
+  - OpenRouter
+  - OpenAI
+  - Anthropic
+  - Ollama
+  - local LLM
+  - macOS
+  - Windows
+  - Linux
+  - Tauri

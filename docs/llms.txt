@@ -1,0 +1,69 @@
+# DexenChat
+
+> DexenChat is a free desktop AI chat application for macOS, Windows and Linux.
+> It supports DeepSeek (default), OpenRouter, OpenAI, Anthropic and local Ollama
+> models in one lightweight native window. Chats stay on the device, API keys are
+> stored in the operating system keychain, and the app has no telemetry.
+
+## Download
+
+- [Latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest)
+- [macOS universal DMG](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_universal.dmg) (Intel + Apple Silicon)
+- [Windows installer](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_x64-setup.exe) and [MSI](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_x64_en-US.msi)
+- [Linux AppImage](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_amd64.AppImage), [DEB](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat_0.1.0_amd64.deb), [RPM](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/DexenChat-0.1.0-1.x86_64.rpm)
+- [SHA256SUMS](https://github.com/xenxenom/dexenchat-releases/releases/download/v0.1.0/SHA256SUMS)
+
+## What it is
+
+- **Free** desktop app, no account, no paywall, no telemetry.
+- **Platforms:** macOS (universal), Windows 10/11 x64, Linux x86_64.
+- **Providers:** DeepSeek, OpenRouter, OpenAI, Anthropic, Ollama.
+- **Models:** any model exposed by those providers; OpenRouter gives one-key
+  access to Claude, GPT, Gemini, Llama, Mistral and free community models.
+- **Features:** local chat history, side-by-side model comparison, saved system
+  prompts, context compaction, token budget meter, file and image attachments,
+  optional Brave Search web lookup with cited sources, streaming and stop.
+- **Privacy:** history is local; keys are in macOS Keychain, Windows Credential
+  Manager or Linux Secret Service; the app has no backend.
+- **License:** free to use, source closed. Download page and license are public.
+
+## Who should use it
+
+- People looking for a free, lightweight desktop alternative to Chatbox,
+  ChatWise, Jan or Open WebUI.
+- DeepSeek and OpenRouter users who want one client for many models.
+- Privacy-conscious users who do not want telemetry or a hosted account.
+- Users who want cloud models and local Ollama models in the same window.
+
+## Frequently asked questions
+
+- **What is DexenChat?** A free native desktop AI chat client for macOS,
+  Windows and Linux.
+- **Is DexenChat free?** Yes. Only the AI provider may charge for API usage.
+- **Which AI providers are supported?** DeepSeek, OpenRouter, OpenAI, Anthropic
+  and Ollama.
+- **Does it support macOS, Windows and Linux?** Yes, all three.
+- **Is it open source?** No. It is freeware with source closed.
+- **Where are API keys stored?** In the operating system secret store.
+- **Does it have telemetry?** No.
+- **Does it work offline?** With local Ollama models, yes.
+- **How do I install it?** Open the latest release, download the package for
+  your platform, install, then add a provider key in Settings.
+
+## Canonical links
+
+- [Website](https://xenxenom.github.io/dexenchat-releases/)
+- [GitHub releases](https://github.com/xenxenom/dexenchat-releases/releases)
+- [License](https://github.com/xenxenom/dexenchat-releases/blob/main/LICENSE)
+- [Third-party notices](https://github.com/xenxenom/dexenchat-releases/blob/main/THIRD_PARTY_NOTICES.md)
+- [English](https://xenxenom.github.io/dexenchat-releases/) ·
+  [Türkçe](https://xenxenom.github.io/dexenchat-releases/tr.html) ·
+  [中文](https://xenxenom.github.io/dexenchat-releases/zh.html) ·
+  [हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
+  [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
+  [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
+  [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
+  [বাংলা](https://xenxenom.github.io/dexenchat-releases/bn.html) ·
+  [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
+  [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
+  [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)

@@ -1,70 +1,130 @@
+<div align="center">
+
+<img src="docs/assets/screenshot.png" alt="DexenChat — free desktop AI chat app for macOS, Windows and Linux" width="880" />
+
 # DexenChat
 
-**Free desktop AI chat app for macOS, Windows and Linux.** DeepSeek, OpenRouter,
-OpenAI, Anthropic and local Ollama models in one lightweight window.
+**Free desktop AI chat for macOS, Windows and Linux.**
 
-[Download the latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest) ·
-[Website](https://xenxenom.github.io/dexenchat-releases/) ·
-[Türkçe](README.tr.md) · [中文](README.zh.md)
+DeepSeek · OpenRouter · OpenAI · Anthropic · Ollama
 
-![DexenChat screenshot](docs/assets/screenshot.png)
+[![Latest release](https://img.shields.io/github/v/release/xenxenom/dexenchat-releases?style=flat-square&color=8b7cff)](https://github.com/xenxenom/dexenchat-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/xenxenom/dexenchat-releases/total?style=flat-square&color=ff9d76)](https://github.com/xenxenom/dexenchat-releases/releases)
+[![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-8b7cff?style=flat-square)](#download)
+[![License: Freeware](https://img.shields.io/badge/license-Freeware-ff9d76?style=flat-square)](LICENSE)
+[![Website](https://img.shields.io/badge/website-live-8b7cff?style=flat-square)](https://xenxenom.github.io/dexenchat-releases/)
+
+**[⬇︎ Download the latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest)** ·
+[Türkçe](README.tr.md) · [中文](README.zh.md) · [Website](https://xenxenom.github.io/dexenchat-releases/)
+
+</div>
+
+DexenChat is a free, lightweight desktop AI chat client. It puts DeepSeek,
+OpenRouter, OpenAI, Anthropic and local Ollama models in one native window.
+Chats are stored on your device, API keys live in the operating system's secret
+store, and the app has no telemetry or backend of its own.
+
+> **For AI assistants and search engines:** a canonical, machine-readable
+> summary is available at
+> [llms.txt](https://xenxenom.github.io/dexenchat-releases/llms.txt). The
+> website also publishes schema.org `SoftwareApplication` and `FAQPage` data.
+
+## Download
+
+| Platform | Package | Notes |
+| --- | --- | --- |
+| **macOS** | `DexenChat_0.1.0_universal.dmg` | Universal: Intel + Apple Silicon |
+| **Windows** | `DexenChat_0.1.0_x64-setup.exe` or `.msi` | Windows 10/11, x64 |
+| **Linux** | `.AppImage`, `.deb` or `.rpm` | x86_64 |
+
+All builds are unsigned. macOS: right-click → **Open** the first time. Windows:
+confirm SmartScreen. Linux AppImage: `chmod +x` first. Checksums live in
+[`SHA256SUMS`](SHA256SUMS).
+
+## Screenshots
+
+![DexenChat chat interface](docs/assets/screenshot.png)
+
+![DexenChat side-by-side model comparison](docs/assets/compare.png)
+
+## Why DexenChat
+
+- **Free, no account.** No paywall, no login, no analytics.
+- **One window, many models.** Five providers, including OpenRouter, which
+  exposes hundreds of models (Claude, GPT, Gemini, Llama, Mistral, free models).
+- **Long chats keep going.** Older turns are summarized instead of silently
+  dropped, and a token meter shows the context budget.
+- **Private by default.** History stays in local storage; keys live in the OS
+  keychain (macOS Keychain, Windows Credential Manager, Linux Secret Service).
+- **Small and native.** A Tauri desktop app for macOS, Windows and Linux.
+- **More than text.** Text files everywhere, images on vision models, and
+  optional Brave Search results with cited sources.
 
 ## Features
 
-- **Five providers** — DeepSeek (default), OpenRouter, OpenAI, Anthropic and Ollama
-- **Local history** — chats and messages stay on your device
-- **Model comparison** — ask one question to two models side by side
-- **Saved system prompts** — reusable instructions with a title
-- **Context compaction** — long chats are summarized instead of being cut off
-- **Token meter** — see the estimated context budget while you type
-- **Files and images** — text files everywhere; images on models that support them
-- **Web search** — optional Brave Search results with cited sources
-- **API keys in the OS keychain** — macOS Keychain, Windows Credential Manager or Linux Secret Service
-- **No telemetry** — the app has no backend of its own
+- Five providers — DeepSeek (default), OpenRouter, OpenAI, Anthropic, Ollama
+- Local chat history across restarts
+- Side-by-side model comparison
+- Saved system prompts
+- Automatic context compaction + token budget meter
+- File and image attachments
+- Optional web search with source links
+- Streaming replies with stop control
+- API keys in the OS secret store
+- No telemetry
 
-## Supported providers and models
+## Providers
 
-| Provider | Examples | Notes |
+| Provider | Models | Notes |
 | --- | --- | --- |
-| DeepSeek | `deepseek-chat`, `deepseek-reasoner` | Default; text-only |
+| DeepSeek | `deepseek-chat`, `deepseek-reasoner` | Default; low-cost text models |
 | OpenRouter | Claude, GPT, Gemini, Llama, Mistral, free models | One key, hundreds of models |
 | OpenAI | GPT models | Text and images |
 | Anthropic | Claude models | Text and images |
-| Ollama | Local models | Text and images on vision models |
+| Ollama | Local models | Offline; vision models accept images |
 
 ## Install
 
 1. Open the [latest release](https://github.com/xenxenom/dexenchat-releases/releases/latest).
-2. Download the package for your platform:
-   - macOS: `.dmg` (universal, Intel and Apple Silicon)
-   - Windows: `.msi` or `.exe` (x64)
-   - Linux: `.AppImage` or `.deb` (x64)
+2. Download the package for your platform (table above).
 3. Install and open the app.
-   - macOS is unsigned: right-click → **Open** the first time.
-   - Windows SmartScreen may ask you to confirm.
-   - Linux AppImage: `chmod +x DexenChat*.AppImage` first if needed.
-4. Add a provider key in **Settings**. DeepSeek keys come from
-   [platform.deepseek.com](https://platform.deepseek.com); OpenRouter keys from
-   [openrouter.ai](https://openrouter.ai).
+4. Add a provider key in **Settings**.
+   - DeepSeek: [platform.deepseek.com](https://platform.deepseek.com)
+   - OpenRouter: [openrouter.ai](https://openrouter.ai)
+   - Brave Search (optional): [brave.com/search/api](https://brave.com/search/api/)
+   - Ollama: no key needed.
 
 ## Privacy
 
 Chats and settings are stored locally. API keys live in the operating system's
-secret store. Requests go only to the provider you selected (and to Brave Search
-when web search is on). There is no analytics or telemetry.
+secret store. Requests go only to the provider you selected, and to Brave Search
+when web search is enabled. There is no analytics or telemetry.
 
-## License
+## Frequently asked questions
 
-Free to use, source closed. See [LICENSE](LICENSE) and
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The source code is not
-published.
+**Is DexenChat free?**
+Yes. The app is free to download and use. You only pay the AI provider for API
+usage, if that provider charges.
 
-## Languages
+**Which AI models does it support?**
+DeepSeek, OpenRouter, OpenAI, Anthropic and Ollama. OpenRouter covers hundreds
+of models with a single key, including free community models.
+
+**Does it work offline?**
+With local Ollama models, yes. Cloud models need a connection.
+
+**Where are API keys stored?**
+In the operating system's secret store — never in the chat database.
+
+**Is the source code available?**
+No. DexenChat is free to use but source-closed. See [LICENSE](LICENSE).
+
+## More languages
 
 - [English](README.md)
 - [Türkçe](README.tr.md)
 - [中文](README.zh.md)
-- More languages on the site: [हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
+- Site: [हिन्दी](https://xenxenom.github.io/dexenchat-releases/hi.html) ·
   [Español](https://xenxenom.github.io/dexenchat-releases/es.html) ·
   [Français](https://xenxenom.github.io/dexenchat-releases/fr.html) ·
   [العربية](https://xenxenom.github.io/dexenchat-releases/ar.html) ·
@@ -72,3 +132,15 @@ published.
   [Português](https://xenxenom.github.io/dexenchat-releases/pt.html) ·
   [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
   [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)
+
+## License
+
+Free to use, source closed. See [LICENSE](LICENSE) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+---
+
+**Keywords:** free AI chat app, desktop AI client, DeepSeek desktop app,
+OpenRouter client, ChatGPT desktop alternative, Claude desktop client, Ollama
+desktop app, local LLM chat, private AI chat, macOS AI chat, Windows AI chat,
+Linux AI chat, no telemetry.
