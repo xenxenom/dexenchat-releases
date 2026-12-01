@@ -133,6 +133,15 @@ No. DexenChat is free to use but source-closed. See [LICENSE](LICENSE).
   [Русский](https://xenxenom.github.io/dexenchat-releases/ru.html) ·
   [اردو](https://xenxenom.github.io/dexenchat-releases/ur.html)
 
+## Support the project
+
+If DexenChat is useful, star this repository, share the
+[release link](https://github.com/xenxenom/dexenchat-releases/releases/latest)
+with someone who needs it, and open an issue for bugs or model requests. There
+is no donation button and no paid tier.
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
 ## License
 
 Free to use, source closed. See [LICENSE](LICENSE) and

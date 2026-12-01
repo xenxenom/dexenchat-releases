@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Download DexenChat
+    url: https://github.com/xenxenom/dexenchat-releases/releases/latest
+    about: Get the latest macOS, Windows or Linux package.
+  - name: DexenChat website
+    url: https://xenxenom.github.io/dexenchat-releases/
+    about: Features, screenshots and FAQ.
